@@ -1,0 +1,59 @@
+{
+  "version": "yantai-v1",
+  "repository": "YantaiApp/yantai-acceptance",
+  "files": {
+    ".github/gov/AGENTS-POLICY.md": {
+      "mode": "full",
+      "sha256": "79cdded2079ae0d96a9de3cc2b01e24e3ceac3f03683e7ebdf37c468a9a5b70e"
+    },
+    ".github/gov/GOVERNANCE.md": {
+      "mode": "full",
+      "sha256": "61d0715928d9a3e9a23c39fcda65d42e363f02b430f3a8cf2b42fd21ddb14576"
+    },
+    ".github/gov/hooks/commit-msg": {
+      "mode": "full",
+      "sha256": "cad000f61e383c6c667e0beeeed85e44377a320f8c65f9545e3c0132f639d2cc"
+    },
+    ".github/gov/hooks/doctor.ts": {
+      "mode": "full",
+      "sha256": "ab7b46d1af0717cfaedb99affbef548d78cbcb8036d684b515e3292635ad429c"
+    },
+    ".github/gov/hooks/hook-runner.ts": {
+      "mode": "full",
+      "sha256": "3d2efa2d3cf8ea4a7c745fb4a8f952bd93ddfa288f85784cd1e91ee2af95a7c2"
+    },
+    ".github/gov/hooks/pre-commit": {
+      "mode": "full",
+      "sha256": "0b4cdae07972f4031cb33335cc454a51782c44cc37e8165eef9ba312af97e968"
+    },
+    ".github/gov/hooks/pre-push": {
+      "mode": "full",
+      "sha256": "655120ec92bc0f3362d23e7299a43c91de9686466642676bb9e9dcdc47ad1822"
+    },
+    "AGENTS.md": {
+      "mode": "full",
+      "sha256": "498ee462472a0e367ac2e3d6eab72a6989bc7858ca74c7d7c0ce3de4f7468aab"
+    },
+    "CLAUDE.md": {
+      "mode": "full",
+      "sha256": "edab33205c7f283e41b65e367ae90b738a34696527a49474926ea11018640304"
+    },
+    "GEMINI.md": {
+      "mode": "full",
+      "sha256": "6ab6c6aafd36ee84268fe187b25709436ac46e7161205a0fba05a7c3ea78bf3d"
+    },
+    "staging/README.md": {
+      "mode": "full",
+      "sha256": "a37c237086d29083b5b4cdf13d077af7c24410f8b55414347d783fd1d0b1c51c"
+    },
+    ".claude/settings.json": {
+      "mode": "partial"
+    },
+    ".gitignore": {
+      "mode": "partial"
+    },
+    ".gitattributes": {
+      "mode": "partial"
+    }
+  }
+}
