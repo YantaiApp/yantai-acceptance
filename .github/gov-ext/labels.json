@@ -1,3 +1,9 @@
 {
-  "labels": []
+  "labels": [
+    {
+      "name": "area:acceptance",
+      "color": "1d76db",
+      "description": "验收流程与治理门禁 acceptance workflow and governance checks"
+    }
+  ]
 }
